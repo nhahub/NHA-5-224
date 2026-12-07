@@ -1,0 +1,21 @@
+﻿indicator_code,status,rows,first,last,days_stale,out_of_range,auto_source,tried
+EG_CPI_INFLATION_ANNUAL,OK,16,2010-12-31,2025-12-31,319.0,0.0,wb:FP.CPI.TOTL.ZG,wb:FP.CPI.TOTL.ZG=OK(16 rows)
+EG_GDP_GROWTH_ANNUAL,OK,16,2010-12-31,2025-12-31,319.0,0.0,wb:NY.GDP.MKTP.KD.ZG,wb:NY.GDP.MKTP.KD.ZG=OK(16 rows)
+EG_GDP_CURRENT_USD,OK,16,2010-12-31,2025-12-31,319.0,0.0,wb:NY.GDP.MKTP.CD,wb:NY.GDP.MKTP.CD=OK(16 rows)
+EG_OFFICIAL_FX_ANNUAL,OK,16,2010-12-31,2025-12-31,319.0,0.0,wb:PA.NUS.FCRF,wb:PA.NUS.FCRF=OK(16 rows)
+EG_LENDING_RATE_ANNUAL,OK,15,2010-12-31,2024-12-31,684.0,0.0,wb:FR.INR.LEND,wb:FR.INR.LEND=OK(15 rows)
+EG_DEPOSIT_RATE_ANNUAL,OK,15,2010-12-31,2024-12-31,684.0,0.0,wb:FR.INR.DPST,wb:FR.INR.DPST=OK(15 rows)
+EG_REAL_INTEREST_ANNUAL,OK,15,2010-12-31,2024-12-31,684.0,0.0,wb:FR.INR.RINR,wb:FR.INR.RINR=OK(15 rows)
+EG_BROAD_MONEY_GROWTH_ANNUAL,OK,16,2010-12-31,2025-12-31,319.0,0.0,wb:FM.LBL.BMNY.ZG,wb:FM.LBL.BMNY.ZG=OK(16 rows)
+EG_UNEMPLOYMENT_ANNUAL,MISSING,0,,,,,,wb:SL.UEM.TOTL.ZS=ERR(HTTP 502)
+EG_FDI_PCT_GDP_ANNUAL,MISSING,0,,,,,,wb:BX.KLT.DINV.WD.GD.ZS=ERR(HTTP 502)
+EG_CURRENT_ACCOUNT_PCT_GDP_ANNUAL,MISSING,0,,,,,,wb:BN.CAB.XOKA.GD.ZS=ERR(HTTP 502)
+EG_INFLATION_HEADLINE_YOY,MISSING,0,,,,,,"tv:('EGIRYY', 'ECONOMICS')=ERR(TradeGlob timeout after 40s) | fred:CPALTT01EGM659N=ERR(('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by t)"
+EG_INFLATION_CORE_YOY,MISSING,0,,,,,,"tv:('EGCCIR', 'ECONOMICS')=ERR(TradeGlob timeout after 40s) | tv:('EGCORECPIYY', 'ECONOMICS')=ERR(TradeGlob timeout after 40s)"
+EG_POLICY_RATE_DEPOSIT,MISSING,0,,,,,,"tv:('EGINTR', 'ECONOMICS')=ERR(TradeGlob failed: Failed to fetch EGINTR: could not convert string to float: '}') | fred:INTDSREGM193N=ERR(('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by t)"
+EG_POLICY_RATE_LENDING,MISSING,0,,,,,,no automatic source enabled/defined
+EG_GDP_GROWTH_YOY_Q,MISSING,0,,,,,,"tv:('EGGDPYY', 'ECONOMICS')=ERR(TradingView skipped after repeated failures)"
+USD_EGP,OK,4391,2010-01-01,2026-11-13,2.0,0.0,yahoo:EGP=X,"tv:('USDEGP', 'FX_IDC')=ERR(TradingView skipped after repeated failures) | yahoo:EGP=X=OK(4391 rows)"
+BRENT,OK,4212,2010-01-04,2026-11-13,2.0,0.0,yahoo:BZ=F,"tv:('UKOIL', 'TVC')=ERR(TradingView skipped after repeated failures) | tv:('UKOIL', 'OANDA')=ERR(TradingView skipped after repeated failures) | tv:('BCOUSD', 'OANDA')=ERR(TradingView skipped after repeated failures) | tv:('BRN1!', 'ICEEUR')=ERR(TradingView skipped after repeated failures) | tv:('BZ1!', 'NYMEX')=ERR(TradingView skipped after repeated failures) | yahoo:BZ=F=OK(4212 rows)"
+GOLD,OK,4243,2010-01-04,2026-11-13,2.0,0.0,yahoo:GC=F,"tv:('GOLD', 'TVC')=ERR(TradingView skipped after repeated failures) | tv:('XAUUSD', 'OANDA')=ERR(TradingView skipped after repeated failures) | tv:('XAUUSD', 'FX_IDC')=ERR(TradingView skipped after repeated failures) | tv:('GC1!', 'COMEX')=ERR(TradingView skipped after repeated failures) | yahoo:GC=F=OK(4243 rows)"
+SP500,OK,4243,2010-01-04,2026-11-13,2.0,0.0,yahoo:^GSPC,"tv:('SPX', 'SP')=ERR(TradingView skipped after repeated failures) | tv:('SPX', 'TVC')=ERR(TradingView skipped after repeated failures) | tv:('US500', 'OANDA')=ERR(TradingView skipped after repeated failures) | tv:('SPY', 'AMEX')=ERR(TradingView skipped after repeated failures) | yahoo:^GSPC=OK(4243 rows)"

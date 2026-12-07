@@ -1,0 +1,309 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>EGX Data Model</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* layout: one hub diagram, then a table and short rules below it */
+:root {
+  --bg:#f4f6f8; --surface:#ffffff; --ink:#15212b; --muted:#5a6978; --line:#cdd6df;
+  --dim:#0b6b63; --fact:#3446a8; --rel:#4f6577; --off:#8795a3; --on-head:#ffffff; --soft:#e9eef3;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg:#0f161c; --surface:#18222b; --ink:#e6edf3; --muted:#9aa9b8; --line:#2d3b48;
+  --dim:#1b857a; --fact:#4a60c9; --rel:#8fa3b5; --off:#6f8091; --on-head:#ffffff; --soft:#1d2933; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg:#0f161c; --surface:#18222b; --ink:#e6edf3; --muted:#9aa9b8; --line:#2d3b48;
+  --dim:#1b857a; --fact:#4a60c9; --rel:#8fa3b5; --off:#6f8091; --on-head:#ffffff; --soft:#1d2933; color-scheme: dark; }
+
+body { background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:15px; line-height:1.55;
+  padding-block:32px 56px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width:1240px; margin:0 auto; display:flex; flex-direction:column; gap:36px; }
+h1 { font-size:clamp(26px,4vw,36px); line-height:1.15; margin:0 0 8px; letter-spacing:-0.01em; text-wrap:balance; }
+h2 { font-size:18px; margin:0 0 12px; text-wrap:balance; }
+.lede { margin:0; color:var(--muted); max-width:68ch; }
+.diagram { background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow-x:auto; }
+figure { margin:0; }
+figcaption { color:var(--muted); font-size:13.5px; padding:12px 16px 16px; max-width:90ch; }
+svg { display:block; width:100%; min-width:960px; height:auto; color:var(--ink); }
+svg text { font-family:var(--sans); fill:var(--ink); }
+.tbl .body { fill:var(--surface); stroke:var(--line); stroke-width:1.2; }
+.tbl.dim .body { stroke:var(--dim); stroke-width:1.6; }
+.tbl.fact .body { stroke:var(--fact); stroke-width:1.6; }
+.tbl.dim .head { fill:var(--dim); } .tbl.fact .head { fill:var(--fact); }
+.hname { font-size:14px; font-weight:700; fill:var(--on-head) !important; }
+.htag { font-size:10px; font-weight:600; letter-spacing:.08em; fill:var(--on-head) !important; opacity:.8; }
+.col { font-family:var(--mono) !important; font-size:12px; }
+.note { font-size:12px; fill:var(--muted) !important; font-style:italic; }
+.key { font-size:10px; font-weight:600; letter-spacing:.06em; fill:var(--muted) !important; }
+.key.off { font-style:italic; font-weight:500; letter-spacing:0; fill:var(--off) !important; }
+.rel { fill:none; stroke:var(--rel); stroke-width:1.6; }
+.rel.off { stroke:var(--off); stroke-width:1.3; stroke-dasharray:5 4; }
+.mk { fill:var(--rel); } .mk.off { fill:var(--off); }
+.card { font-size:15px; font-weight:700; fill:var(--rel) !important; }
+.card.one { font-size:12px; }
+.cap { font-size:12px; font-weight:600; fill:var(--muted) !important; letter-spacing:.02em; }
+.legend { display:flex; flex-wrap:wrap; gap:10px 28px; padding:0 16px 16px; font-size:13px; color:var(--muted); }
+.legend span { display:inline-flex; align-items:center; gap:8px; }
+.legend svg { width:34px; min-width:0; height:10px; }
+.sw { width:12px; height:12px; border-radius:3px; display:inline-block; }
+.sw.dim { background:var(--dim); } .sw.fact { background:var(--fact); }
+.tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+table { border-collapse:collapse; width:100%; min-width:640px; font-size:14px; }
+th, td { text-align:left; padding:9px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); background:var(--soft); }
+tr:last-child td { border-bottom:0; }
+td.num { text-align:right; font-variant-numeric:tabular-nums; }
+th.num { text-align:right; }
+code { font-family:var(--mono); font-size:12.5px; background:var(--soft); padding:1px 5px; border-radius:4px; }
+.cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:28px; }
+.cols > div { min-width:0; }
+ul { margin:0; padding-left:20px; display:flex; flex-direction:column; gap:8px; }
+p { margin:0 0 10px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>EGX Data Model</h1>
+    <p class="lede">Seven fact tables share four dimension tables, so one filter on company, sector or date reaches every table it should. This is a galaxy schema, also called a fact constellation.</p>
+  </header>
+
+  <section>
+    <figure class="diagram">
+      <div style="overflow-x:auto">
+<svg viewBox="0 0 1180 910" role="img" aria-label="Galaxy schema: Prices, Fin_BS, Fin_IS, Fin_CF and Dividends share Dim_Company. All seven fact tables share Dim_Date. Indices links to Dim_Index and Fact_Macro links to Dim_Macro. Every relationship is one-to-many from the dimension to the fact table.">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="arrOff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="mk off" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<path class="rel" d="M270,320 C340,320 340,109 410,109" marker-end="url(#arr)"/>
+<text class="card" x="390" y="103" text-anchor="end">*</text>
+<path class="rel" d="M930,338 C790,338 790,127 650,127" marker-end="url(#arr)"/>
+<text class="card" x="672" y="121">*</text>
+<path class="rel" d="M270,320 C340,320 340,237 410,237" marker-end="url(#arr)"/>
+<text class="card" x="390" y="231" text-anchor="end">*</text>
+<path class="rel" d="M930,338 C790,338 790,255 650,255" marker-end="url(#arr)"/>
+<text class="card" x="672" y="249">*</text>
+<path class="rel off" d="M930,338 C790,338 790,273 650,273" marker-end="url(#arrOff)"/>
+<path class="rel" d="M270,320 C340,320 340,365 410,365" marker-end="url(#arr)"/>
+<text class="card" x="390" y="359" text-anchor="end">*</text>
+<path class="rel" d="M930,338 C790,338 790,383 650,383" marker-end="url(#arr)"/>
+<text class="card" x="672" y="377">*</text>
+<path class="rel off" d="M930,338 C790,338 790,401 650,401" marker-end="url(#arrOff)"/>
+<path class="rel" d="M270,320 C340,320 340,493 410,493" marker-end="url(#arr)"/>
+<text class="card" x="390" y="487" text-anchor="end">*</text>
+<path class="rel" d="M930,338 C790,338 790,511 650,511" marker-end="url(#arr)"/>
+<text class="card" x="672" y="505">*</text>
+<path class="rel off" d="M930,338 C790,338 790,529 650,529" marker-end="url(#arrOff)"/>
+<path class="rel" d="M270,320 C340,320 340,621 410,621" marker-end="url(#arr)"/>
+<text class="card" x="390" y="615" text-anchor="end">*</text>
+<path class="rel" d="M930,338 C790,338 790,639 650,639" marker-end="url(#arr)"/>
+<text class="card" x="672" y="633">*</text>
+<path class="rel off" d="M930,338 C790,338 790,657 650,657" marker-end="url(#arrOff)"/>
+<text class="card one" x="278" y="314">1</text>
+<text class="card one" x="914" y="332">1</text>
+<path class="rel" d="M1000,463 V732 H530 V760" marker-end="url(#arr)"/>
+<text class="card one" x="1006" y="479">1</text><text class="card" x="538" y="752">*</text>
+<path class="rel" d="M1090,463 V744 H810 V760" marker-end="url(#arr)"/>
+<text class="card one" x="1096" y="479">1</text><text class="card" x="818" y="752">*</text>
+<path class="rel" d="M270,799 H410" marker-end="url(#arr)"/>
+<text class="card one" x="278" y="793">1</text><text class="card" x="392" y="793">*</text>
+<path class="rel" d="M980,799 H930" marker-end="url(#arr)"/>
+<text class="card one" x="966" y="793">1</text><text class="card" x="940" y="793">*</text>
+<text class="cap" x="20" y="271">Shared by 5 fact tables</text>
+<text class="cap" x="930" y="289">Shared by all 7 fact tables</text>
+<g class="tbl dim" transform="translate(20,281)">
+<rect class="body" width="250" height="200" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h238 a6,6 0 0 1 6,6 v24 h-250 z"/>
+<text class="hname" x="12" y="20">Dim_Company</text>
+<text class="htag" x="238" y="20" text-anchor="end">DIM</text>
+<text class="col" x="12" y="44">Symbol</text>
+<text class="key" x="238" y="44" text-anchor="end">PK</text>
+<text class="col" x="12" y="62">description</text>
+<text class="col" x="12" y="80">sector</text>
+<text class="col" x="12" y="98">industry</text>
+<text class="col" x="12" y="116">exchange</text>
+<text class="col" x="12" y="134">currency</text>
+<text class="col" x="12" y="152">ticker_currency</text>
+<text class="col" x="12" y="170">isin</text>
+<text class="col" x="12" y="188">first_price</text>
+</g>
+<g class="tbl dim" transform="translate(930,299)">
+<rect class="body" width="230" height="164" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h218 a6,6 0 0 1 6,6 v24 h-230 z"/>
+<text class="hname" x="12" y="20">Dim_Date</text>
+<text class="htag" x="218" y="20" text-anchor="end">DIM</text>
+<text class="col" x="12" y="44">Date</text>
+<text class="key" x="218" y="44" text-anchor="end">PK</text>
+<text class="col" x="12" y="62">Year</text>
+<text class="col" x="12" y="80">Quarter</text>
+<text class="col" x="12" y="98">Month</text>
+<text class="col" x="12" y="116">MonthName</text>
+<text class="col" x="12" y="134">WeekNumber</text>
+<text class="col" x="12" y="152">DayName</text>
+</g>
+<g class="tbl fact" transform="translate(410,70)">
+<rect class="body" width="240" height="110" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Prices</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">symbol</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">datetime</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">open · high · low · close</text>
+<text class="col" x="12" y="98">volume</text>
+</g>
+<g class="tbl fact" transform="translate(410,198)">
+<rect class="body" width="240" height="110" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Fin_BS</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">Symbol</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">EndDate</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">SourceDate</text>
+<text class="key off" x="228" y="80" text-anchor="end">inactive</text>
+<text class="note" x="12" y="98">+ 17 value columns</text>
+</g>
+<g class="tbl fact" transform="translate(410,326)">
+<rect class="body" width="240" height="110" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Fin_IS</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">Symbol</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">EndDate</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">SourceDate</text>
+<text class="key off" x="228" y="80" text-anchor="end">inactive</text>
+<text class="note" x="12" y="98">+ 20 value columns</text>
+</g>
+<g class="tbl fact" transform="translate(410,454)">
+<rect class="body" width="240" height="110" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Fin_CF</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">Symbol</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">EndDate</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">SourceDate</text>
+<text class="key off" x="228" y="80" text-anchor="end">inactive</text>
+<text class="note" x="12" y="98">+ 9 value columns</text>
+</g>
+<g class="tbl fact" transform="translate(410,582)">
+<rect class="body" width="240" height="110" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Dividends</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">Symbol</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">Coupon_Date_ISO</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">Payment_Date_ISO</text>
+<text class="key off" x="228" y="80" text-anchor="end">inactive</text>
+<text class="col" x="12" y="98">Year · Amount</text>
+</g>
+<g class="tbl dim" transform="translate(20,760)">
+<rect class="body" width="250" height="74" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h238 a6,6 0 0 1 6,6 v24 h-250 z"/>
+<text class="hname" x="12" y="20">Dim_Index</text>
+<text class="htag" x="238" y="20" text-anchor="end">DIM</text>
+<text class="col" x="12" y="44">index_code</text>
+<text class="key" x="238" y="44" text-anchor="end">PK</text>
+<text class="note" x="12" y="62">EGX30 · EGX70 · EGX100</text>
+</g>
+<g class="tbl fact" transform="translate(410,760)">
+<rect class="body" width="240" height="110" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Indices</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">index_code</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">datetime</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">open · high · low · close</text>
+<text class="col" x="12" y="98">volume</text>
+</g>
+<g class="tbl fact" transform="translate(690,760)">
+<rect class="body" width="240" height="128" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h228 a6,6 0 0 1 6,6 v24 h-240 z"/>
+<text class="hname" x="12" y="20">Fact_Macro</text>
+<text class="htag" x="228" y="20" text-anchor="end">FACT</text>
+<text class="col" x="12" y="44">indicator_code</text>
+<text class="key" x="228" y="44" text-anchor="end">FK</text>
+<text class="col" x="12" y="62">date</text>
+<text class="key" x="228" y="62" text-anchor="end">FK</text>
+<text class="col" x="12" y="80">value</text>
+<text class="col" x="12" y="98">available_from · frequency</text>
+<text class="col" x="12" y="116">quality_flag</text>
+</g>
+<g class="tbl dim" transform="translate(980,760)">
+<rect class="body" width="180" height="128" rx="6"/>
+<path class="head" d="M0,6 a6,6 0 0 1 6,-6 h168 a6,6 0 0 1 6,6 v24 h-180 z"/>
+<text class="hname" x="12" y="20">Dim_Macro</text>
+<text class="htag" x="168" y="20" text-anchor="end">DIM</text>
+<text class="col" x="12" y="44">indicator_code</text>
+<text class="key" x="168" y="44" text-anchor="end">PK</text>
+<text class="col" x="12" y="62">name</text>
+<text class="col" x="12" y="80">category</text>
+<text class="col" x="12" y="98">unit</text>
+<text class="col" x="12" y="116">frequency</text>
+</g>
+</svg>
+      </div>
+      <div class="legend">
+        <span><i class="sw dim"></i> Dimension table</span>
+        <span><i class="sw fact"></i> Fact table</span>
+        <span><svg viewBox="0 0 34 10" aria-hidden="true"><line class="rel" x1="0" y1="5" x2="34" y2="5"/></svg> Active relationship</span>
+        <span><svg viewBox="0 0 34 10" aria-hidden="true"><line class="rel off" x1="0" y1="5" x2="34" y2="5"/></svg> Inactive relationship</span>
+        <span><b>1</b> one side &nbsp; <b>*</b> many side &nbsp; arrowhead = direction the filter flows</span>
+      </div>
+      <figcaption>Every relationship is one-to-many and runs from a dimension to a fact table. Prices, the three financial statements and Dividends meet through Dim_Company. All seven fact tables meet through Dim_Date. No two fact tables are joined to each other directly.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Tables at a glance</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Table</th><th>Role</th><th>One row is</th><th>Key</th><th class="num">Rows</th></tr></thead>
+        <tbody>
+          <tr><td><code>Dim_Company</code></td><td>Dimension</td><td>One company</td><td><code>Symbol</code></td><td class="num">194</td></tr>
+          <tr><td><code>Dim_Date</code></td><td>Dimension</td><td>One calendar day</td><td><code>Date</code></td><td class="num">2,861</td></tr>
+          <tr><td><code>Dim_Index</code></td><td>Dimension</td><td>One index</td><td><code>index_code</code></td><td class="num">3</td></tr>
+          <tr><td><code>Dim_Macro</code></td><td>Dimension</td><td>One economic indicator</td><td><code>indicator_code</code></td><td class="num">20</td></tr>
+          <tr><td><code>Prices</code></td><td>Fact</td><td>One company on one trading day</td><td><code>symbol</code> + <code>datetime</code></td><td class="num">365,123</td></tr>
+          <tr><td><code>Fin_BS</code></td><td>Fact</td><td>One company at one quarter end</td><td><code>Symbol</code> + <code>EndDate</code></td><td class="num">5,721</td></tr>
+          <tr><td><code>Fin_IS</code></td><td>Fact</td><td>One company at one quarter end</td><td><code>Symbol</code> + <code>EndDate</code></td><td class="num">5,699</td></tr>
+          <tr><td><code>Fin_CF</code></td><td>Fact</td><td>One company at one quarter end</td><td><code>Symbol</code> + <code>EndDate</code></td><td class="num">5,647</td></tr>
+          <tr><td><code>Dividends</code></td><td>Fact</td><td>One dividend payout</td><td><code>Symbol</code> + <code>Coupon_Date_ISO</code></td><td class="num">677</td></tr>
+          <tr><td><code>Indices</code></td><td>Fact</td><td>One index on one trading day</td><td><code>index_code</code> + <code>datetime</code></td><td class="num">5,363</td></tr>
+          <tr><td><code>Fact_Macro</code></td><td>Fact</td><td>One indicator on one date</td><td><code>indicator_code</code> + <code>date</code></td><td class="num">18,134</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="cols">
+    <div>
+      <h2>Rules for building it in Power BI</h2>
+      <ul>
+        <li>Set every relationship to one-to-many with a single filter direction, from the dimension to the fact table.</li>
+        <li>Create <code>Dim_Date</code> with <code>CALENDAR(DATE(2019,1,1), DATE(2026,10,31))</code>, add Year, Quarter and Month columns, and mark it as the date table.</li>
+        <li>Create <code>Dim_Index</code> from a reference of <code>Indices</code>: keep <code>index_code</code> and remove duplicates.</li>
+        <li>Filter <code>Fact_Macro</code> to the same date window. Its rows from 2010 to 2018 have no matching day in <code>Dim_Date</code>.</li>
+        <li>The 149 dividend rows without a coupon date cannot link to the calendar. Show them by the <code>Year</code> column.</li>
+        <li>Dashed relationships stay inactive. Switch one on inside a measure with <code>USERELATIONSHIP</code>.</li>
+        <li>Key columns must have the same data type on both sides (text with text, date with date).</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Why a galaxy schema</h2>
+      <p>The tables measure different things (daily prices, quarterly statements, payouts, index levels, macro figures), so they cannot share one fact table. Each keeps its own grain and links to the same company and date tables.</p>
+      <p>Picking the Banks sector or the year 2024 therefore filters prices, statements and dividends together, with no relationship between the fact tables.</p>
+      <p>Two points to watch. <code>FAIT</code> and <code>FAITA</code> are two listings of the same bank with identical statements, so a bank-level count will include it twice unless a parent column is added to <code>Dim_Company</code>. The machine learning table is built later in Python by joining these tables; it is not part of this model.</p>
+    </div>
+  </section>
+</div>
+
+</body></html>

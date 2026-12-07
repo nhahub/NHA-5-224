@@ -1,0 +1,20 @@
+﻿check,status,detail
+file present: IS,FAIL,file not found in data/
+file present: BS,FAIL,file not found in data/
+file present: CF,FAIL,file not found in data/
+companies: master vs tickers,WARN,"2 in master but not in tickers: ['EGS30AJ1C016', 'EGS65861C014'] | 2 in tickers but not in master: ['CCAPP', 'HALN']"
+companies: master vs prices,WARN,"5 in master but not in prices: ['EGS30AJ1C016', 'EGS3I0S1C019', 'EGS65621C012', 'EGS65861C014', 'RMTV'] | 5 in prices but not in master: ['CCAPP', 'EGS385S1C012', 'EGS73M81C012', 'FCMD', 'HALN']"
+companies: master vs dividends,WARN,"8 in master but not in dividends: ['EGS30AJ1C016', 'EGS370O1C013', 'EGS3I0S1C019', 'EGS65101C015', 'EGS65621C012', 'EGS65861C014', 'EGS659O1C015', 'EGS72L31C011'] | 2 in dividends but not in master: ['CCAPP', 'HALN']"
+currency: master,WARN,"{'EGP': 279, 'USD': 17}"
+currency: non-EGP lines in master,WARN,"['CFGH', 'EGBE', 'EGSA', 'ELAB', 'ENPI', 'FAITA', 'GPPL', 'GTEX', 'MOIL', 'NAHO', 'NDRL', 'PMSC', 'SAIB', 'SEIGA', 'SPHT', 'TRTO', 'VLMR']"
+currency: dividends,WARN,"{'EGP': 697, nan: 157, 'USD': 2}"
+prices: common end date,WARN,"latest date in data = 2026-11-01; 7 tickers end >7 days earlier (suspended/delisted or failed download): ['EGS370O1C013', 'EGS385S1C012', 'EGS65101C015', 'EGS659O1C015', 'EGS72L31C011', 'EGS73M81C012', 'FCMD']"
+prices: history cut at the 5000-bar limit,WARN,"81 tickers have >=5000 bars so older history may be missing: ['ABUK', 'ACGC', 'ADCI', 'ADIB', 'AFDI', 'AFMC', 'ALCN', 'AMOC', 'APSW', 'AXPH', 'CANA', 'CEFM', 'CERA', 'CIEB', 'COMI', 'CPCI', 'CSAG', 'DAPH', 'EAST', 'ECAP']..."
+prices: 1-bar stubs,WARN,"['EGS65101C015', 'EGS72L31C011', 'EGS73M81C012', 'NAMI']"
+"prices: duplicate (symbol,date)",OK,0
+prices: Excel row limit,OK,"985,464 rows (parts files are written when above 1,000,000)"
+indices: end dates,OK,"{'EGX100_EWI': '2026-11-01', 'EGX30': '2026-11-01', 'EGX70_EWI': '2026-11-01'}"
+indices: start dates (differ by index - use the latest start for comparisons),INFO,"{'EGX100_EWI': '2020-05-10', 'EGX30': '1998-01-01', 'EGX70_EWI': '2017-01-02'}"
+indices vs prices: same last date,OK,indices 2026-11-01 vs prices 2026-11-01
+dividends: collection status,INFO,"{'OK': 699, 'PAGE_OK_NO_STRUCTURED_TABLE': 129, 'HTTP_404': 28}"
+dividends: coupon date range,INFO,2016-03-15 -> 2026-04-14

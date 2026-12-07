@@ -1,0 +1,19 @@
+{
+ "companies": 177,
+ "trading_days": 1898,
+ "first_day": "2019-01-02",
+ "last_day": "2026-10-29",
+ "idx_last": 49596.1,
+ "idx_chg": -0.04429538219628948,
+ "value_traded_12m": 1818874241569.7546,
+ "best_model": "LightGBM",
+ "accuracy": 0.5673930589184827,
+ "auc": 0.6032979081088193,
+ "f1": 0.6167778836987607,
+ "precision": 0.6007428040854225,
+ "recall": 0.633692458374143,
+ "n_train": 11682,
+ "n_test": 3717,
+ "base_rate": 0.5493677697067527,
+ "prediction_month": "2026-10"
+}

@@ -1,0 +1,178 @@
+symbol,description,sector,month,close,prob_up,signal
+RREI,Arab Real Estate Investment Co.,Consumer Durables,2026-10,2.65,0.6170185575801275,Strong
+CNFN,Contact Financial Holding SAE,Finance,2026-10,3.73,0.6149264037177611,Strong
+ISPH,Ibnsina Pharma,Distribution Services,2026-10,9.99,0.6119761765636028,Strong
+APSW,Arab Polvara Spinning & Weaving Co.,Process Industries,2026-10,7.4,0.6033521198184324,Strong
+ZMID,Zahraa Maadi Investment & Development,Finance,2026-10,6.63,0.6015150639737012,Strong
+EMFD,Emaar Misr for Development SAE,Finance,2026-10,11.8,0.5977944240615498,Strong
+IFAP,International Agricultural Products,Process Industries,2026-10,16.75,0.594970495667668,Strong
+UPMS,Union Pharmacist Company For Medical Services And Investment,Health Services,2026-10,10.3,0.5912909873611008,Strong
+AMPI,AL Moasher Pay for Electronic Payment and Collection (S.A.E),Technology Services,2026-10,2.34,0.5891340718393379,Strong
+ASCM,ASEC Co. for Mining,Non-Energy Minerals,2026-10,43.49,0.5847485245299923,Strong
+COSG,Cairo Oils & Soap,Consumer Non-Durables,2026-10,1.28,0.5823152008466481,Strong
+RACC,Raya Contact Center,Commercial Services,2026-10,7.22,0.5816528151327457,Strong
+IBCT,International Business Corp. for Trading & Agencies,Distribution Services,2026-10,10.69,0.5812572422421636,Strong
+AREH,Egyptian Real Estate Group,Industrial Services,2026-10,1.06,0.5743657230008535,Strong
+EHDR,Egyptians Housing Development & Reconstruction,Finance,2026-10,2.04,0.5697123118836013,Strong
+GMCI,GMC Group for Industrial Commercial & Financial Investments,Distribution Services,2026-10,1.41,0.5674461346420907,Strong
+ECAP,El Ezz Ceramics & Porcelain Co. (Gemma),Producer Manufacturing,2026-10,26.78,0.5654624308358257,Strong
+PHDC,Palm Hills Development Co.,Finance,2026-10,11.4,0.5646376395745809,Strong
+SMFR,Samad Misr-EGYFERT,Distribution Services,2026-10,186.15,0.5639502226411472,Strong
+ELEC,Electro Cable Egypt,Producer Manufacturing,2026-10,1.53,0.5631446993183369,Strong
+ELKA,El Kahera Housing,Finance,2026-10,1.44,0.5619111947249763,Strong
+WKOL,Wadi Kom Ombo Land Reclamation,Industrial Services,2026-10,243.75,0.5565880277524623,Strong
+CICH,CI Capital Holding for Financial Investments,Finance,2026-10,10.61,0.55633466019083,Strong
+DSCW,Dice Sports & Casual Wear Manufacturers SAE,Consumer Non-Durables,2026-10,1.5,0.5555090479456558,Strong
+OIH,Orascom Investment Holding SAE,Communications,2026-10,1.67,0.5550773657348109,Strong
+UEFM,Upper Egypt Flour Mills Co.,Process Industries,2026-10,452.9,0.5550318449615131,Strong
+MTIE,MM Group for Industry & International Trade,Distribution Services,2026-10,7.0,0.5511544685654184,Strong
+SUGR,Delta Sugar,Process Industries,2026-10,49.0,0.5508671538564852,Strong
+ADPC,Arab Dairy Products Co. Arab Dairy - Panda,Consumer Non-Durables,2026-10,3.01,0.5503872740756568,Strong
+EDFM,East Delta Flour Mills Co.,Consumer Non-Durables,2026-10,376.05,0.550143946556655,Strong
+OBRI,El Obour Real Estate Investment,Finance,2026-10,22.93,0.5494373164251207,Neutral
+ORWE,Oriental Weavers Carpet,Consumer Durables,2026-10,23.34,0.5488270539490959,Neutral
+CEFM,Middle Egypt Flour Mills,Process Industries,2026-10,118.17,0.5484127147535311,Neutral
+ELWA,Elwadi for International Investment & Development,Consumer Services,2026-10,1.57,0.5482312036871848,Neutral
+ALCN,Alexandria Containers & Goods,Transportation,2026-10,31.57,0.5411587540977439,Neutral
+EGCH,Egyptian Chemical Industries,Process Industries,2026-10,10.52,0.5399484817400511,Neutral
+UNIP,Universal Co. for Paper & Packaging Materials-Unipack,Process Industries,2026-10,0.288,0.5391809494243855,Neutral
+MICH,Misr Chemical Industries Ltd.,Process Industries,2026-10,40.54,0.5382851515117623,Neutral
+EGAL,Egypt Aluminum,Non-Energy Minerals,2026-10,304.0,0.5365911323597511,Neutral
+HRHO,EFG Holding S.A.E.,Finance,2026-10,23.6,0.5326363331239038,Neutral
+BTFH,Beltone Holding,Finance,2026-10,2.36,0.5326293714391023,Neutral
+EFID,Edita Food Industries SAE,Consumer Non-Durables,2026-10,17.75,0.5326261218406529,Neutral
+MOSC,Misr Oils & Soap Co.,Process Industries,2026-10,240.8,0.5325677199164067,Neutral
+OLFI,Obour Land for Food Industries,Consumer Non-Durables,2026-10,19.13,0.5314479363072079,Neutral
+SCFM,South Cairo & Giza Mills & Bakeries,Process Industries,2026-10,209.0,0.5300012473150014,Neutral
+EGAS,Egypt Gas Co.,Utilities,2026-10,46.96,0.5292745413700244,Neutral
+MFSC,Misr Duty Free Shops Co.,Retail Trade,2026-10,33.42,0.5274387829562464,Neutral
+CIEB,Credit Agricole Egypt,Finance,2026-10,22.54,0.5230086053944539,Neutral
+ROTO,Rowad Tourism (Al Rowad) Co,Finance,2026-10,30.7,0.5222169505551865,Neutral
+JUFO,Juhayna Food Industries,Consumer Non-Durables,2026-10,23.3,0.5199494821507094,Neutral
+PRCL,General Co. for Ceramic & Porcelain Products,Retail Trade,2026-10,19.98,0.5193884272661601,Neutral
+FAITA,Faisal Islamic Bank of Egypt,Finance,2026-10,55.932,0.5184149658428217,Neutral
+EOSB,El Orouba Securities Brokerage,Finance,2026-10,1.61,0.5182379243971845,Neutral
+OCDI,Six of October Development & Investment (SODIC),Finance,2026-10,23.79,0.5174393721514418,Neutral
+MFPC,Misr Fertilizers Production Company MOPCO,Process Industries,2026-10,44.85,0.5162989790987962,Neutral
+SAUD,Al Baraka Bank Egypt,Finance,2026-10,20.57,0.5154215698568667,Neutral
+WCDF,Middle & West Delta Flour Mills Co.,Process Industries,2026-10,498.84,0.5131382576820871,Neutral
+ICFC,International Co. for Fertilizers & Chemicals,Process Industries,2026-10,22.9,0.5127444204511923,Neutral
+KZPC,Kafr El Zayat Pesticides & Chemical Co.,Process Industries,2026-10,12.87,0.5091518678063135,Neutral
+MPRC,Egyptian Media Production City,Consumer Services,2026-10,32.07,0.5075123436603844,Neutral
+EXPA,Export Development Bank of Egypt,Finance,2026-10,14.04,0.5070909112076372,Neutral
+AXPH,Alexandria Company for Pharmaceuticals and Chemical Industries,Health Technology,2026-10,1391.85,0.5053616453856218,Neutral
+BIGP,ElBarbary Investment Group,Distribution Services,2026-10,0.224,0.5022805838714062,Neutral
+ASPI,Aspire Capital Holding for Financial Investments,Finance,2026-10,0.303,0.49758875164086686,Neutral
+CSAG,Canal Shipping Agencies Co.,Transportation,2026-10,33.8,0.4942197408814776,Neutral
+ARAB,Arab Developers Holding,Finance,2026-10,0.239,0.4939111178505748,Neutral
+MOED,Egyptian Modern Education Systems,Commercial Services,2026-10,0.473,0.49228041791524263,Neutral
+POUL,Cairo Poultry Co.,Process Industries,2026-10,9.55,0.49076836652485495,Neutral
+ODIN,ODIN Investments,Finance,2026-10,2.09,0.49031849937236865,Neutral
+ATLC,Al Tawfeek Leasing Company-A.T.LEASE,Finance,2026-10,4.96,0.4892789882074561,Neutral
+ORHD,Orascom Development Egypt (S.A.E),Consumer Durables,2026-10,9.9,0.48804307533608204,Neutral
+HELI,Heliopolis Housing,Consumer Durables,2026-10,6.47,0.4877104960124446,Neutral
+SKPC,Sidi Kerir Petrochemicals,Process Industries,2026-10,15.0,0.48731551922058847,Neutral
+GSSC,General Silos & Storage Co.,Retail Trade,2026-10,255.37,0.4872427433195617,Neutral
+MHOT,Misr Hotels Co.,Consumer Services,2026-10,15.3,0.4871111007888941,Neutral
+COMI,Commercial International Bank - Egypt (CIB) S.A.E.,Finance,2026-10,120.47,0.48489617569339855,Neutral
+ATQA,Misr National Steel,Producer Manufacturing,2026-10,9.05,0.48455232888512345,Neutral
+MENA,Mena Touristic & Real Estate Investment,Finance,2026-10,5.62,0.482715556465511,Neutral
+ELSH,El-Shams Housing & Development SA,Finance,2026-10,10.15,0.48187288695113906,Neutral
+SEIG,Saudi Egyptian Investment & Finance Co. SAE,Finance,2026-10,186.4,0.4816801778257026,Neutral
+EAST,Eastern Company,Consumer Non-Durables,2026-10,32.44,0.4807193618862605,Neutral
+GBCO,GB Corp,Distribution Services,2026-10,23.3,0.4776145843187072,Neutral
+CCRS,Gulf Canadian Real Estate Investment Co.,Finance,2026-10,1.66,0.4771419552561944,Neutral
+ETRS,Egyptian Transport And Commercial Services Co. (Egytrans Nosco),Transportation,2026-10,10.4,0.47657820706307624,Neutral
+AFDI,Alahly For Development & Investment,Finance,2026-10,42.96,0.47409948223721193,Neutral
+ARCC,Arabian Cement Company,Non-Energy Minerals,2026-10,64.5,0.47367915898766244,Neutral
+ENGC,Industrial Engineering Co. for Construction & Development,Producer Manufacturing,2026-10,36.0,0.4718206343475628,Neutral
+PHAR,Egyptian International Pharmaceutical Industries Co.,Health Technology,2026-10,102.57,0.4700106634136043,Neutral
+SPIN,Alexandria Spinning & Weaving,Process Industries,2026-10,14.3,0.4687359487560278,Neutral
+FAIT,Faisal Islamic Bank of Egypt,Finance,2026-10,43.34,0.4679605597605994,Neutral
+PRMH,Prime Holding,Finance,2026-10,1.88,0.46088505305645255,Neutral
+UNIT,United Housing Construction SA,Finance,2026-10,17.8,0.46063034842671124,Neutral
+SVCE,South Valley Cement Co.,Non-Energy Minerals,2026-10,8.7,0.4587862273543164,Neutral
+ORAS,Orascom Construction Plc,Industrial Services,2026-10,822.0,0.45752428625811364,Neutral
+NHPS,National Housing for Professional Syndicates,Finance,2026-10,56.02,0.45748955499479743,Neutral
+SWDY,El Sewedy Electric Company,Producer Manufacturing,2026-10,112.25,0.4566392870266677,Neutral
+LCSW,Lecico Egypt SAE,Producer Manufacturing,2026-10,36.47,0.4447781920973924,Weak
+EPCO,Egypt for Poultry Co.,Process Industries,2026-10,7.87,0.44411176892305365,Weak
+UEGC,El-Saeed Contracting & Real Estate Investment Co. SCCD,Industrial Services,2026-10,1.43,0.4402102567508874,Weak
+AALR,General Co. for Land Reclamation Development & Reconstruction,Finance,2026-10,216.33,0.44013949305908995,Weak
+MPCO,Mansourah Poultry Co.,Process Industries,2026-10,1.81,0.4399699599002024,Weak
+ZEOT,Extracted Oils & Derivatives Co.,Process Industries,2026-10,10.47,0.4399339497868813,Weak
+EGTS,Egyptian for Tourism Resorts,Utilities,2026-10,12.37,0.43858570222004456,Weak
+ELNA,El Nasr for Manufacturing Agricultural Crops,Process Industries,2026-10,38.0,0.4351349111496348,Weak
+NCCW,Nasr Co. for Civil Works,Industrial Services,2026-10,5.19,0.43490391450238114,Weak
+TMGH,Talaat Moustafa Group Holding,Finance,2026-10,80.4,0.4306617240652019,Weak
+GIHD,Gharbia Islamic Housing Development,Consumer Durables,2026-10,40.85,0.4297039095211563,Weak
+COPR,Cooper for Commercial Investment & Real Estate Development,Finance,2026-10,0.4,0.42921972978753514,Weak
+EEII,El Arabia Engineering Industries,Electronic Technology,2026-10,1.66,0.42464327466891705,Weak
+SNFC,Sharkia National Food,Process Industries,2026-10,10.81,0.4202900093387286,Weak
+ALUM,Arab Aluminum Co. SAE,Non-Energy Minerals,2026-10,18.16,0.4173598420804022,Weak
+CLHO,Cleopatra Hospital Company,Health Services,2026-10,13.57,0.41730709660426246,Weak
+CERA,Arab Ceramic Co. - Ceramica Remas,Producer Manufacturing,2026-10,1.06,0.41530659306939,Weak
+EBSC,Osool ESB Securities Brokerage,Finance,2026-10,1.48,0.40674304748080536,Weak
+SCEM,Sinai Cement Co.,Non-Energy Minerals,2026-10,84.85,0.40566427079369155,Weak
+RUBX,Rubex International for Plastic & Acrylic Manufacturing,Consumer Durables,2026-10,12.82,0.4046968168174633,Weak
+ADCI,Arab Pharmaceuticals,Health Technology,2026-10,271.18,0.4040247912769564,Weak
+EFIC,Egyptian Financial & Industrial Co.,Process Industries,2026-10,141.76,0.4002363838637675,Weak
+MOIN,Mohandes Insurance Co.,Finance,2026-10,28.74,0.39911275438039884,Weak
+AMOC,Alexandria Mineral Oils Co.,Energy Minerals,2026-10,14.0,0.3982930143042078,Weak
+MEPA,Medical Packaging Company,Process Industries,2026-10,1.29,0.39748791302608866,Weak
+MILS,North Cairo Mills Co.,Process Industries,2026-10,125.13,0.3962015756005923,Weak
+ABUK,Abou Kir Fertilizers & Chemical Industries Co.,Process Industries,2026-10,88.03,0.39471002257358667,Weak
+FNAR,Al Fanar Contracting Construction Trade Import & Export Co.,Industrial Services,2026-10,9.26,0.3923099597066799,Weak
+RAYA,Raya Holding for Financial Investments SAE,Technology Services,2026-10,5.6,0.3909483649748146,Weak
+RKAZ,REKAZ Financial Holding,Process Industries,2026-10,4.25,0.38525036007014535,Weak
+PHTV,Pyramisa Hotels,Consumer Services,2026-10,319.1,0.37816269984903145,Weak
+QNBE,Qatar National Bank,Finance,2026-10,53.01,0.37726338746964994,Weak
+SIPC,Sabaa International Company for Pharmaceutial and Chemical Industry,Health Technology,2026-10,4.7,0.3712251287318472,Weak
+AIFI,Atlas for Investment & Food Industries SAE,Process Industries,2026-10,1.88,0.36886680875585726,Weak
+IDRE,Ismailia Development & Real Estate Co.,Consumer Durables,2026-10,36.58,0.36880606400347626,Weak
+CPCI,Kahira Pharmaceuticals & Chemical Industries Co.,Health Technology,2026-10,604.0,0.36875232666354285,Weak
+GGCC,Giza General Contracting & Real Estate Investment,Industrial Services,2026-10,0.545,0.36790738017001134,Weak
+CCAP,QALA For Financial Investments,Finance,2026-10,6.13,0.36724688765337077,Weak
+AIH,Arabia Investments Holding SAE,Finance,2026-10,0.77,0.3670044140123719,Weak
+EALR,El Arabia for Land Reclamation,Finance,2026-10,265.37,0.3658164816213746,Weak
+MBSC,Misr Beni Suef Cement Co. SAE,Non-Energy Minerals,2026-10,301.98,0.36295907790369825,Weak
+NARE,Naeem Real Estate Holding Group,Finance,2026-10,13.01,0.35716591111914753,Weak
+ADIB,Abu Dhabi Islamic Bank-Egypt,Finance,2026-10,46.33,0.35609948870959623,Weak
+SDTI,Sharm Dreams Co. for Tourism Investment,Consumer Services,2026-10,83.0,0.3547479322980137,Weak
+AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,2026-10,7.62,0.35134430618293294,Weak
+INFI,Ismailia National Food Industries,Consumer Non-Durables,2026-10,115.02,0.34773917327549003,Weak
+BINV,B Investments Holding SAE,Finance,2026-10,52.52,0.34723844903714535,Weak
+DAPH,Development & Engineering Consultants,Finance,2026-10,79.23,0.34556311227226466,Weak
+ACAMD,Arab Co. for Asset Management & Development,Finance,2026-10,1.94,0.34546211429682033,Weak
+HDBK,Housing & Development Bank,Finance,2026-10,97.1,0.3437377147147453,Weak
+ETEL,Telecom Egypt,Communications,2026-10,120.1,0.3431931734830707,Weak
+MASR,Madinet Masr for Housing & Development,Finance,2026-10,6.93,0.33975605816747256,Weak
+OCPH,October Pharma Co.,Health Technology,2026-10,184.64,0.33828667832958986,Weak
+GRCA,Grand Investment Capital,Finance,2026-10,26.24,0.3303104970335452,Weak
+MIPH,Minapharm Pharmaceuticals,Health Technology,2026-10,750.0,0.32917764425720974,Weak
+DEIN,Delta Insurance,Finance,2026-10,12.42,0.3282666404482826,Weak
+AMES,Alexandria New Medical Center Co.,Health Services,2026-10,33.1,0.32528483606953346,Weak
+EASB,Egyptian Arabian Company for Securities Brokerage EAC,Finance,2026-10,6.08,0.3159664802741854,Weak
+AMER,Amer Group Holding,Finance,2026-10,4.36,0.31309289956068936,Weak
+NINH,Nozha International Hospital,Health Services,2026-10,15.08,0.3009002413029578,Weak
+MBEG,MB for Engineering & Contracting,Distribution Services,2026-10,5.05,0.2950637978291901,Weak
+MCQE,Misr Cement Co. (Qena),Non-Energy Minerals,2026-10,167.85,0.29417789570987757,Weak
+DTPP,Delta for Printing & Packaging,Process Industries,2026-10,44.05,0.2922909711288206,Weak
+KWIN,El Kahera El Watania Investment,Finance,2026-10,55.4,0.2919858276127586,Weak
+MAAL,Marseilla Al Masreia Al Khalegeya for Holding Investment,Finance,2026-10,6.9,0.29093290260397453,Weak
+CANA,Suez Canal Bank SAE,Finance,2026-10,46.5,0.28287656240598125,Weak
+BIOC,GlaxoSmithKline S.A.E.,Distribution Services,2026-10,290.7,0.2817484796645077,Weak
+EPPK,El Ahram Co. for Printing & Packing,Process Industries,2026-10,9.78,0.27385572011494325,Weak
+AMIA,Arab Moltaqa Investments Company,Finance,2026-10,17.2,0.2728206618448184,Weak
+ICID,International Company for Investment & Development,Finance,2026-10,17.71,0.2706633895324793,Weak
+ISMA,Ismailia Misr Poultry,Process Industries,2026-10,19.3,0.26390027698123575,Weak
+VERT,Vertika for Industry & Trade,Technology Services,2026-10,4.2,0.2572327800773287,Weak
+GTWL,Golden Textiles & Clothes Wool,Process Industries,2026-10,104.6,0.25583889184425684,Weak
+MMAT,Marsa Marsa Alam for Tourism Development,Consumer Services,2026-10,4.49,0.25263547909824746,Weak
+GPIM,GPI For Urban Growth,Finance,2026-10,1.5,0.24417270073401734,Weak
+MPCI,Memphis Pharmaceutical & Chemical Industries,Health Technology,2026-10,326.0,0.24255170856117256,Weak
+AFMC,Alexandria Flour Mills Co.,Retail Trade,2026-10,124.5,0.23414282419728166,Weak
+TYCN,Tycoon Holding Company For Financial Investments,Finance,2026-10,9.64,0.21011526745011258,Weak
+CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,2026-10,2.49,0.20482653052480773,Weak
+NIPH,El-Nile Co. for Pharmaceuticals & Chemical Industries,Health Technology,2026-10,283.0,0.18881037582224733,Weak
+ADRI,Arab Development & Real Estate Investment,Finance,2026-10,12.36,0.1645913075154157,Weak

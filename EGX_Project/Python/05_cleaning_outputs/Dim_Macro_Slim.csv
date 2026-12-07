@@ -1,0 +1,21 @@
+﻿indicator_code,name,category,unit,frequency
+EG_CPI_INFLATION_ANNUAL,Egypt CPI inflation (annual average),Egypt,%,A
+EG_GDP_GROWTH_ANNUAL,Egypt real GDP growth (annual),Egypt,%,A
+EG_GDP_CURRENT_USD,"Egypt GDP, current USD",Egypt,USD,A
+EG_OFFICIAL_FX_ANNUAL,"Official exchange rate, annual average",Egypt,EGP per USD,A
+EG_LENDING_RATE_ANNUAL,"Bank lending rate, annual",Egypt,%,A
+EG_DEPOSIT_RATE_ANNUAL,"Bank deposit rate, annual",Egypt,%,A
+EG_REAL_INTEREST_ANNUAL,"Real interest rate, annual",Egypt,%,A
+EG_BROAD_MONEY_GROWTH_ANNUAL,"Broad money growth, annual",Egypt,%,A
+USD_EGP,US dollar in Egyptian pounds,FX,EGP per USD,D
+BRENT,Brent crude oil,Global,USD/barrel,D
+GOLD,Gold futures,Global,USD/oz,D
+SP500,S&P 500,Global,index,D
+EG_POLICY_RATE_DEPOSIT,CBE overnight deposit rate,Egypt,%,M
+EG_POLICY_RATE_LENDING,CBE overnight lending rate,Egypt,%,M
+EG_INFLATION_HEADLINE_YOY,"Egypt headline inflation (YoY, urban)",Egypt,%,M
+EG_INFLATION_CORE_YOY,Egypt core inflation (YoY),Egypt,%,M
+EG_GDP_GROWTH_YOY_Q,"Egypt real GDP growth (YoY, quarterly, modeled from annual)",Egypt,%,Q
+EG_UNEMPLOYMENT_ANNUAL,"Unemployment rate, annual",Egypt,%,A
+EG_FDI_PCT_GDP_ANNUAL,"Foreign direct investment, % of GDP",Egypt,% of GDP,A
+EG_CURRENT_ACCOUNT_PCT_GDP_ANNUAL,"Current account balance, % of GDP",Egypt,% of GDP,A

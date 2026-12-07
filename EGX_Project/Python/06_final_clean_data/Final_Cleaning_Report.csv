@@ -1,0 +1,96 @@
+﻿table,check,value
+Dim_Company_Clean.csv,Rows read,177
+Dim_Company,Values that could not be converted,0
+Dim_Company,Duplicate symbols,0
+Dim_Company,Rows saved,177
+Dim_Company,Columns saved,9
+Dim_Company,Missing cells,0
+Dim_Date,Rows saved,2861
+Dim_Date,Columns saved,7
+Dim_Date,Missing cells,0
+Prices_Clean.csv,Rows read,335946
+Prices,Values that could not be converted,0
+Prices,Companies,177
+Prices,Date range,2019-01-02 to 2026-10-29
+Prices,"Duplicate (symbol, date) rows",0
+Prices,Rows saved,335946
+Prices,Columns saved,7
+Prices,Missing cells,0
+Indices_Clean.csv,Rows read,5363
+Indices,Values that could not be converted,0
+Indices,Index codes,"['EGX100', 'EGX30', 'EGX70']"
+Indices,"Duplicate (index, date) rows",0
+Indices,Rows saved,5363
+Indices,Columns saved,7
+Indices,Missing cells,0
+Dim_Index,Rows saved,3
+Dim_Index,Columns saved,1
+Dim_Index,Missing cells,0
+Fact_Macro_Slim.csv,Rows read,18134
+Fact_Macro,Values that could not be converted,0
+Fact_Macro,Rows outside the project window removed,9705
+Fact_Macro,Indicators,20
+Fact_Macro,"Duplicate (indicator, date) rows",0
+Fact_Macro,Rows saved,8429
+Fact_Macro,Columns saved,6
+Fact_Macro,Missing cells,6387
+Dim_Macro_Slim.csv,Rows read,20
+Dim_Macro,Rows saved,20
+Dim_Macro,Columns saved,5
+Dim_Macro,Missing cells,0
+Dividends_Clean.csv,Rows read,639
+Dividends,Values that could not be converted,0
+Dividends,Companies,135
+Dividends,Rows without a coupon date,126
+Dividends,Rows saved,639
+Dividends,Columns saved,5
+Dividends,Missing cells,757
+Fin_BS_Clean.csv,Rows read,6107
+Fin_BS,Values that could not be converted,0
+Fin_BS,Rows removed (same company and date),852
+Fin_BS,Companies,177
+Fin_BS,Date range,2019-03-31 to 2026-09-30
+Fin_BS,Rows saved,5255
+Fin_BS,Columns saved,20
+Fin_BS,Missing cells,5053
+Fin_IS_Clean.csv,Rows read,5280
+Fin_IS,Values that could not be converted,0
+Fin_IS,Rows removed (same company and date),44
+Fin_IS,Companies,177
+Fin_IS,Date range,2019-03-31 to 2026-09-30
+Fin_IS,Rows saved,5236
+Fin_IS,Columns saved,23
+Fin_IS,Missing cells,5511
+Fin_CF_Clean.csv,Rows read,5246
+Fin_CF,Values that could not be converted,0
+Fin_CF,Rows removed (same company and date),58
+Fin_CF,Companies,177
+Fin_CF,Date range,2019-03-31 to 2026-09-30
+Fin_CF,Rows saved,5188
+Fin_CF,Columns saved,12
+Fin_CF,Missing cells,5790
+Keys,Dim_Company: duplicate Symbol values,0
+Keys,Dim_Date: duplicate Date values,0
+Keys,Dim_Index: duplicate index_code values,0
+Keys,Dim_Macro: duplicate indicator_code values,0
+Keys,"Fin_BS: duplicate (Symbol, EndDate) pairs",0
+Keys,"Fin_IS: duplicate (Symbol, EndDate) pairs",0
+Keys,"Fin_CF: duplicate (Symbol, EndDate) pairs",0
+Relationships,Prices[symbol] -> Dim_Company[Symbol]: rows with no match,0
+Relationships,Prices[datetime] -> Dim_Date[Date]: rows with no match,0
+Relationships,Fin_BS[Symbol] -> Dim_Company[Symbol]: rows with no match,0
+Relationships,Fin_BS[EndDate] -> Dim_Date[Date]: rows with no match,0
+Relationships,Fin_IS[Symbol] -> Dim_Company[Symbol]: rows with no match,0
+Relationships,Fin_IS[EndDate] -> Dim_Date[Date]: rows with no match,0
+Relationships,Fin_CF[Symbol] -> Dim_Company[Symbol]: rows with no match,0
+Relationships,Fin_CF[EndDate] -> Dim_Date[Date]: rows with no match,0
+Relationships,Dividends[Symbol] -> Dim_Company[Symbol]: rows with no match,0
+Relationships,Dividends[Coupon_Date_ISO] -> Dim_Date[Date]: rows with no match,0
+Relationships,Indices[index_code] -> Dim_Index[index_code]: rows with no match,0
+Relationships,Indices[datetime] -> Dim_Date[Date]: rows with no match,0
+Relationships,Fact_Macro[indicator_code] -> Dim_Macro[indicator_code]: rows with no match,0
+Relationships,Fact_Macro[date] -> Dim_Date[Date]: rows with no match,0
+Coverage,Companies in Dim_Company without Prices rows,[]
+Coverage,Companies in Dim_Company without Fin_BS rows,[]
+Coverage,Companies in Dim_Company without Fin_IS rows,[]
+Coverage,Companies in Dim_Company without Fin_CF rows,[]

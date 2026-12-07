@@ -1,0 +1,21 @@
+﻿indicator_code,name,category,unit,frequency,assumed_release_lag_days,series_used
+EG_CPI_INFLATION_ANNUAL,Egypt CPI inflation (annual average),Egypt,%,A,200,wb:FP.CPI.TOTL.ZG
+EG_GDP_GROWTH_ANNUAL,Egypt real GDP growth (annual),Egypt,%,A,200,wb:NY.GDP.MKTP.KD.ZG
+EG_GDP_CURRENT_USD,"Egypt GDP, current USD",Egypt,USD,A,200,wb:NY.GDP.MKTP.CD
+EG_OFFICIAL_FX_ANNUAL,"Official exchange rate, annual average",Egypt,EGP per USD,A,200,wb:PA.NUS.FCRF
+EG_LENDING_RATE_ANNUAL,"Bank lending rate, annual",Egypt,%,A,200,wb:FR.INR.LEND
+EG_DEPOSIT_RATE_ANNUAL,"Bank deposit rate, annual",Egypt,%,A,200,wb:FR.INR.DPST
+EG_REAL_INTEREST_ANNUAL,"Real interest rate, annual",Egypt,%,A,200,wb:FR.INR.RINR
+EG_BROAD_MONEY_GROWTH_ANNUAL,"Broad money growth, annual",Egypt,%,A,200,wb:FM.LBL.BMNY.ZG
+USD_EGP,US dollar in Egyptian pounds,FX,EGP per USD,D,0,yahoo:EGP=X
+BRENT,Brent crude oil,Global,USD/barrel,D,0,yahoo:BZ=F
+GOLD,Gold futures,Global,USD/oz,D,0,yahoo:GC=F
+SP500,S&P 500,Global,index,D,0,yahoo:^GSPC
+EG_POLICY_RATE_DEPOSIT,CBE overnight deposit rate,Egypt,%,M,0,manual
+EG_POLICY_RATE_LENDING,CBE overnight lending rate,Egypt,%,M,0,manual
+EG_INFLATION_HEADLINE_YOY,"Egypt headline inflation (YoY, urban)",Egypt,%,M,15,manual
+EG_INFLATION_CORE_YOY,Egypt core inflation (YoY),Egypt,%,M,15,manual
+EG_GDP_GROWTH_YOY_Q,"Egypt real GDP growth (YoY, quarterly, modeled from annual)",Egypt,%,Q,75,manual
+EG_UNEMPLOYMENT_ANNUAL,"Unemployment rate, annual",Egypt,%,A,200,manual
+EG_FDI_PCT_GDP_ANNUAL,"Foreign direct investment, % of GDP",Egypt,% of GDP,A,200,manual
+EG_CURRENT_ACCOUNT_PCT_GDP_ANNUAL,"Current account balance, % of GDP",Egypt,% of GDP,A,200,manual
