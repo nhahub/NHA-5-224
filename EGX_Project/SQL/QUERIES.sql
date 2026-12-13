@@ -1,4 +1,3 @@
--- 04: EGX queries (SQL Server). Format: "-- [Group] Button name" then the query. The GUI reads this file.
 -- [Overview] Total companies
 SELECT COUNT(*) AS total_companies FROM Dim_Company;
 
